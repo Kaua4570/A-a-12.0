@@ -1,0 +1,20 @@
+DISK DOURADO - SITE COMPLETO (pronto para subir)
+
+COMO SUBIR
+  Envie TODOS os arquivos desta pasta para o seu GitHub Pages (ou hospedagem),
+  substituindo os atuais. Já vem com o seu firebase-config.js.
+
+ENDEREÇOS
+  index.html        Site do cliente (novo visual)
+  painel.html       Painel do dono (novo visual, mesma senha de antes)
+  admin.html        Painel antigo: continua com a tela do entregador
+                    (Minha rota) e a importação de backup
+  index-antigo.html Site do cliente antigo, guardado caso precise voltar
+
+PARA VOLTAR AO SITE ANTIGO
+  Renomeie index.html para index-novo.html e index-antigo.html para index.html.
+
+SEGURANÇA
+  A senha do painel (ADMIN_SENHA) só protege na tela, e as regras do Firestore
+  precisam ser configuradas no console do Firebase para só permitir o que o
+  site realmente usa. Troque a senha por uma forte.
