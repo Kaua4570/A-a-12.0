@@ -1,0 +1,23 @@
+DISK DOURADO - NOVO SITE E PAINEL
+
+O QUE TEM
+  novo.html + site.js     Site do cliente no visual novo.
+  painel.html + painel.js Painel do dono no visual novo.
+
+COMO INSTALAR
+  1. Faça uma cópia da sua pasta atual (backup).
+  2. Extraia estes 4 arquivos na MESMA pasta do seu site. Eles usam o
+     firebase-config.js, o entrega.js e o logo.png que você já tem.
+     Nenhum arquivo seu é trocado.
+  3. Abra  seu-site/novo.html  (cliente)  e  seu-site/painel.html  (dono).
+  4. Faça um pedido de teste e aceite no painel. Quando estiver tudo certo,
+     renomeie o index.html antigo para index-antigo.html e o novo.html
+     para index.html.
+
+O painel entra com a mesma senha do seu admin.html (ADMIN_SENHA).
+O admin.html antigo continua funcionando e é o único que tem a tela do
+entregador (Minha rota) e a importação de backup.
+
+CAMPOS NOVOS GRAVADOS NO BANCO (o site antigo ignora, não quebra)
+  produtos: maisPedido, opcoesRotulo (nomes das opções de preço)
+  config/loja: tempoEntrega, aviso
